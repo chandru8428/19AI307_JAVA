@@ -21,8 +21,8 @@ To create a java program for calculate cube of a number using static method.
  ```
 /*
 Program to implement a Static method using Java
-Developed by: SANDHIYA M
-RegisterNumber:  212224220086
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

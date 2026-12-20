@@ -17,8 +17,8 @@ To write a Java program that creates a StringBuilder object and “sb” is poin
  ```
 /*
 Program to implement a StringBuilder Object Reference in Java
-Developed by: SANDHIYA M
-RegisterNumber: 212224220086  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

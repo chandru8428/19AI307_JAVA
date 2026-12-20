@@ -19,8 +19,8 @@ To Create a java program to display the value of area of triangle get the radius
  ```
 /*
 Program to implement a tightly encapsulated class using Java
-Developed by: SANDHIYA M
-RegisterNumber: 212224220086
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

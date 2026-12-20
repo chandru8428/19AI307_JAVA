@@ -23,8 +23,8 @@ To create  a Java program to perform the inheritance concept for employee detail
  ```
 /*
 Program to implement a Inheritance using Java
-Developed by: 212224220086
-RegisterNumber: 212224220086
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

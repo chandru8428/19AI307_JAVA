@@ -20,8 +20,8 @@ To create a java program that returns the sum of all the values in a 2D array.
  ```
 /*
 Program to implement a Multi Dimensional Array using Java
-Developed by: SANDHIYA M
-RegisterNumber: 212224220086
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

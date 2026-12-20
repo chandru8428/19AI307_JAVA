@@ -18,8 +18,8 @@ To Create a java program to read input and  print length of the string in java a
  ```
 /*
 Program to implement a String Builder using Java
-Developed by: SANDHIYA M
-RegisterNumber: 212224220086
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

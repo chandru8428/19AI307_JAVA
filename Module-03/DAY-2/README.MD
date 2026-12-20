@@ -18,8 +18,8 @@ To develop a java program use replace() method replaces the given String from th
  ```
 /*
 Program to implement a String Buffer using Java
-Developed by: SANDHIYA M
-RegisterNumber: 212224220086 
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

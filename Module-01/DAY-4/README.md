@@ -24,8 +24,8 @@ b)	Call the 'calculateArea' method on the 'rectangle' object
  ```
 /*
 Program to implement a User Defined Method using Java
-Developed by: SANDHIYA M
-RegisterNumber:  212224220086
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

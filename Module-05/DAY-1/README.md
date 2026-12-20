@@ -22,8 +22,8 @@ To Create a java program to display name and location of the vehicle and use the
  ```
 /*
 Program to implement a Data Hiding & Encapsulation using Java
-Developed by: SANDHIYA M
-RegisterNumber: 212224220086
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

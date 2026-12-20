@@ -15,8 +15,8 @@ To create a java program to read input and print length of the string in java.
  ```
 /*
 Program to implement a String and its Operations using Java
-Developed by: SANDHIYA M
-RegisterNumber: 212224220086  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

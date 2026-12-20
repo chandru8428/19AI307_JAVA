@@ -20,8 +20,8 @@ III.	Call the displayDetails() method for each student.
  ```
 /*
 Program to implement a Static Variable using Java
-Developed by: SANDHIYA M 
-RegisterNumber: 212224220086  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

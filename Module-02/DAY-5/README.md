@@ -18,8 +18,8 @@ To write a Java program that reads an array size and elements from the user and 
  ```
 /*
 Program to implement a Second Largest Element in an Array
-Developed by: SANDHIYA M 
-RegisterNumber: 212224220086  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

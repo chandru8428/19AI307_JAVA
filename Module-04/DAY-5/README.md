@@ -26,8 +26,8 @@ To write a parameterized constructor in the Employee class that initializes name
  ```
 /*
 Program to implement a Parameterized Constructor Using Java
-Developed by: SANDHIYA M
-RegisterNumber: 212224220086 
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 
