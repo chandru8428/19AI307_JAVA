@@ -24,8 +24,8 @@ b.	Call the methods to get input and display results.
  ```
 /*
 Program to implement a Multiple Inheritance
-Developed by: 
-RegisterNumber:  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

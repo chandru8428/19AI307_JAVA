@@ -19,8 +19,8 @@
  ```
 /*
 Program to implement a Buffer Input/Output Stream using Java
-Developed by: 
-RegisterNumber:  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

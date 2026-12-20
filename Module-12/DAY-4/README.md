@@ -25,8 +25,8 @@ To Write a java program to create vector and read the elements for two vector in
  ```
 /*
 Program to implement a JAVA QUEUE using Java
-Developed by: 
-RegisterNumber:  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

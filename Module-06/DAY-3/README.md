@@ -24,8 +24,8 @@
  ```
 /*
 Program to implement a Hierarchical Inheritance using Java
-Developed by: 
-RegisterNumber:  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 

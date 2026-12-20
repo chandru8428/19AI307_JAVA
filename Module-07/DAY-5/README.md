@@ -20,8 +20,8 @@ To implement method overloading in Java to calculate the sum of two and three nu
  ```
 /*
 Program to implement a Method Overloading in Java
-Developed by: 
-RegisterNumber:  
+Developed by: chandru.k
+RegisterNumber: 212224220017
 */
 ```
 
